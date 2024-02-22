@@ -9,7 +9,6 @@ Welcome to the temp-name wiki!
 ## PR convention
 
 ```
-//
 ## PR 체크리스트
 다음 요구사항을 충족하는지 확인해주세요
 
