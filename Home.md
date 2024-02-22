@@ -1,11 +1,5 @@
 Welcome to the temp-name wiki!
 
-- \[ 목차 \]
-- [PR convention](#pr-convention)
-- [Code convention](#code-convention)
-- [커밋 컨벤션](#커밋-컨벤션)
-  * [커밋 imoji](#커밋-imoji)
-
 ## PR convention
 
 ```
@@ -131,7 +125,3 @@ Emoji | Description
 🤝 | 파일을 병합 할 때
 
 </details>
-
-<br><br><br>
-
-( 목차 생성: http://ecotrust-canada.github.io/markdown-toc/ )
