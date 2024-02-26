@@ -25,6 +25,9 @@ Welcome to the temp-name wiki!
 <!!!작성부분!!!>
 -설명
 <!!!작성부분!!!>
+
+## Merge 후 브랜치 삭제 여부
+- [ ] 반영된 브랜치 삭제
 ```
 
 ## Code convention
