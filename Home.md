@@ -1,36 +1,10 @@
-Welcome to the temp-name wiki!
+Welcome to the seoul-public-service wiki!
 
 ## PR convention
 
-```
-## PR 체크리스트
-다음 요구사항을 충족하는지 확인해주세요
-
-- [ ] 커밋메세지 규칙을 따릅니다.
-
-## PR 유형
-어떤 변경사항이 있는지 모두 체크해 주세요
-
-- [ ] 기능구현
-- [ ] 버그픽스
-- [ ] 리팩토링
-- [ ] 문서 변경
-- [ ] 레이아웃
-- [ ] 기타
-
-## 변경사항 작성
-
--기능
-
-
--설명
-
-
-## Merge 후 브랜치 보존 여부
-(합친 브랜치는 삭제하는 것을 기본값으로 합니다. 브랜치를 유지할 필요가 있는 경우에 체크해주시기 바랍니다.)
-
-- [ ] 반영된 브랜치 보존
-```
+PR 템플릿을 만들었습니다.\
+[.github/pull_request_template.md](https://github.com/nbc-SpaceS/seoul-public-service/blob/dev/.github/pull_request_template.md)에 있습니다.
+PR 작성 시 자동으로 불러와집니다.
 
 ## Code convention
 
